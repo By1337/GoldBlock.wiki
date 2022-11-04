@@ -1,0 +1,1 @@
+GoldBlock wiki
